@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#020a12">
+  <title>Overload Coach</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">✓</div>
+        <div>
+          <div class="brand-title">OVERLOAD <span>COACH</span></div>
+          <div class="brand-sub">Progressive overload, made simple</div>
+        </div>
+      </div>
+      <button class="icon-btn" id="notifyBtn" title="Notifications">♧</button>
+    </header>
+
+    <main id="app"></main>
+
+    <nav class="bottom-nav" id="bottomNav">
+      <button data-tab="home"><span>⌂</span><small>Home</small></button>
+      <button data-tab="workouts"><span>◉</span><small>Workouts</small></button>
+      <button data-tab="programs"><span>▦</span><small>Programs</small></button>
+      <button data-tab="prs"><span>♜</span><small>PRs</small></button>
+      <button data-tab="advisor"><span>↗</span><small>Overload</small></button>
+      <button data-tab="more"><span>⋯</span><small>More</small></button>
+    </nav>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "Overload Coach",
+  "short_name": "Overload Coach",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020a12",
+  "theme_color": "#020a12",
+  "description": "Progressive overload workout tracker inspired by the supplied reference."
+}
